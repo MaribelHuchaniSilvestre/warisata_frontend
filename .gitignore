@@ -1,0 +1,18 @@
+node_modules/
+.next/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Public folder (excluding images)
+public/*
+!public/.gitkeep
+# If images are stored anywhere else, exclude them
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.gif
+**/*.svg
+**/*.ico
